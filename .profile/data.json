@@ -1,5 +1,5 @@
 {
- "key": "990feead",
+ "key": "5390f9ca",
  "stars": 73,
  "contributions": 757,
  "repos": 18,
@@ -114,9 +114,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
