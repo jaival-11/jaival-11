@@ -1,6 +1,6 @@
 {
- "key": "341eb4c6",
- "stars": 73,
+ "key": "fc296f85",
+ "stars": 74,
  "contributions": 758,
  "repos": 18,
  "followers": 9,
@@ -218,7 +218,7 @@
    "url": "https://github.com/jaival-11/Simple-File-Manager",
    "text": "No bloat simple file manager",
    "fork": false,
-   "stars": 5,
+   "stars": 6,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -291,6 +291,23 @@
    ]
   },
   {
+   "name": "Simple-File-Manager",
+   "url": "https://github.com/jaival-11/Simple-File-Manager",
+   "text": "No bloat simple file manager",
+   "fork": false,
+   "stars": 6,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "file-manager",
+    "minimal",
+    "nobloat",
+    "simple",
+    "android-app",
+    "android-application"
+   ]
+  },
+  {
    "name": "lastfm-obsidian-plugin",
    "url": "https://github.com/jaival-11/lastfm-obsidian-plugin",
    "text": "Seamlessly fetches scrobbles, artists, albums and cover art from Last.fm and auto creates notes with properties which can be directly used in Base.",
@@ -308,23 +325,6 @@
     "songs",
     "sync",
     "tracks"
-   ]
-  },
-  {
-   "name": "Simple-File-Manager",
-   "url": "https://github.com/jaival-11/Simple-File-Manager",
-   "text": "No bloat simple file manager",
-   "fork": false,
-   "stars": 5,
-   "language": "Kotlin",
-   "topics": [
-    "android",
-    "file-manager",
-    "minimal",
-    "nobloat",
-    "simple",
-    "android-app",
-    "android-application"
    ]
   },
   {
