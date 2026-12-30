@@ -1,5 +1,5 @@
 {
- "key": "af1d109f",
+ "key": "afda6548",
  "stars": 83,
  "contributions": 762,
  "repos": 19,
@@ -119,16 +119,20 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 29
  },
  "pins": [
